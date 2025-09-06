@@ -1,0 +1,10 @@
+{% load static %}
+<link rel="stylesheet" href="{% static 'pages/style.css' %}">
+<form method="post">
+    {% csrf_token %}
+    <input type="text" name="name" required>
+    <input type="email" name="email" required>
+    <input type="text" name="subject">
+    <textarea name="message" required></textarea>
+    <button type="submit">Send</button>
+</form>

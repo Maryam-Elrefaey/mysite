@@ -1,0 +1,7 @@
+{% load static %}
+<link rel="stylesheet" href="{% static 'pages/style.css' %}">
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Send</button>
+</form>
